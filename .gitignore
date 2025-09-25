@@ -12,9 +12,16 @@ __pycache__/
 *.log
 migration.log
 
-# Configuration files with sensitive data
+# Configuration files with sensitive data (NEVER COMMIT THESE)
 config_your_data.ini
 config_test.ini
+*_config.ini
+*.config
+
+# API keys and tokens
+*.key
+*.token
+*.secret
 
 # IDE files
 .vscode/
@@ -26,7 +33,7 @@ config_test.ini
 .DS_Store
 Thumbs.db
 
-# Test files
+# Test files (optional - these contain API calls)
 *_test.py
 test_*.py
 detailed_test.py
@@ -38,3 +45,8 @@ find_tickets.py
 *.tmp
 *.temp
 *.bak
+
+# Local data files
+tickets.txt
+*.csv
+*.json.local

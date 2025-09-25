@@ -1,0 +1,38 @@
+# Configuration file for Assembla to Azure DevOps migration
+# Copy this file to config_your_data.ini and fill in your actual values
+# DO NOT commit config_your_data.ini to version control
+
+[assembla]
+# Your Assembla space ID 
+space_id = YOUR_SPACE_ID_HERE
+
+# Assembla API credentials - GET THESE FROM YOUR ASSEMBLA ACCOUNT
+# Go to: https://app.assembla.com/user/edit/manage_clients
+api_key = YOUR_API_KEY_HERE
+api_secret = YOUR_API_SECRET_HERE
+
+# Assembla API base URL (change if using different region)
+base_url = https://api.assembla.com
+
+[azure_devops]
+# Your Azure DevOps organization
+organization = YOUR_ORG_NAME_HERE
+
+# Your Azure DevOps project
+project = YOUR_PROJECT_NAME_HERE
+
+# Personal Access Token - CREATE THIS IN AZURE DEVOPS
+# Go to: https://dev.azure.com/YOUR_ORG/_usersSettings/tokens
+# Create token with "Work Items (Read & Write)" permissions
+personal_access_token = YOUR_PAT_TOKEN_HERE
+
+[migration]
+# Migration settings
+batch_size = 10
+api_delay = 0.5
+max_retries = 3
+
+# Instructions:
+# 1. Copy this file to config_your_data.ini
+# 2. Replace all YOUR_*_HERE placeholders with actual values
+# 3. Never commit config_your_data.ini to version control
