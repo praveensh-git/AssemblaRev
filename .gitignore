@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+migration.log
+
+# Configuration files with sensitive data
+config_your_data.ini
+config_test.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+*_test.py
+test_*.py
+detailed_test.py
+auth_debug.py
+postman_test.py
+find_tickets.py
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
